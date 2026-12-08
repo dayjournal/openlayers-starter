@@ -48,8 +48,9 @@ export default defineConfig({
         },
         {
             // Build separately with the Pages base for the subpath check.
+            // Both ports share a preview lock in Vite 8.4 because the root, config and mode match.
             command:
-                'pnpm exec vite build --base /openlayers-starter/ --outDir dist-subpath && pnpm exec vite preview --base /openlayers-starter/ --outDir dist-subpath --host 127.0.0.1 --port 4174 --strictPort',
+                'pnpm exec vite build --base /openlayers-starter/ --outDir dist-subpath && pnpm exec vite preview --base /openlayers-starter/ --outDir dist-subpath --host 127.0.0.1 --port 4174 --strictPort --bypass-lock',
             url: 'http://127.0.0.1:4174/openlayers-starter/',
             reuseExistingServer: false,
             timeout: 120_000,
