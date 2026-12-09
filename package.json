@@ -1,6 +1,6 @@
 {
   "name": "openlayers-starter",
-  "version": "10.11.0.7",
+  "version": "10.11.0.8",
   "private": true,
   "description": "",
   "scripts": {
@@ -22,7 +22,7 @@
     "@types/node": "^24.19.2",
     "prettier": "^3.9.10",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "ol": "^10.11.0"
